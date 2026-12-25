@@ -1,0 +1,11 @@
+{
+  "schema_version": 2,
+  "name": "Backpack Progression (8S -> +3M -> +6M -> +1L -> +2L -> +1XL + 2x3x3S)",
+  "mod_id": "BackpackProgression",
+  "author": "slimeking29",
+  "description": "5-tier planet-progression backpack upgrades (up to 26S + 6M + 2L + 1XL + F9 pocket-base platform storage preserving silos, canisters, batteries, and generators), seamless mining/storage overflow, working solar/wind, and upgraded world explorer backpacks.",
+  "version": "5.6.1",
+  "game_build": "1.45.1.0",
+  "sync": "serverclient",
+  "enable_ue4ss": true
+}

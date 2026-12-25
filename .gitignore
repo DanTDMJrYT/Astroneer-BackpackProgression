@@ -1,0 +1,10 @@
+raw/vanilla/
+native/AstroSlotExt/build/
+staging/000-*.pak
+staging/BackpackProgression/Astro/
+staging/BackpackProgression/UE4SS/dlls/
+tools/BackpackProgressionBuilder/bin/
+tools/BackpackProgressionBuilder/obj/
+release/
+*.tmp
+*.bak

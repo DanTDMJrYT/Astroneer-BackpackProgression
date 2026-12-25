@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RestoreConfigFile>NuGet.Config</RestoreConfigFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="UAssetAPI">
+      <HintPath>/home/slimeking29/.nuget/packages/uassetapi/1.1.0/lib/net8.0/UAssetAPI.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>/home/slimeking29/.nuget/packages/newtonsoft.json/13.0.3/lib/net6.0/Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="ZstdSharp">
+      <HintPath>/home/slimeking29/.nuget/packages/zstdsharp.port/0.8.0/lib/net8.0/ZstdSharp.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+</Project>
